@@ -1,0 +1,34 @@
+web_server:
+  bind: 0.0.0.0
+  port: 5050
+
+tasks:
+  movies:
+    rss: https://ncore.pro/bookmarks/XXXNNNNNNXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    accept_all: true
+    qbittorrent:
+      host: qbittorrent
+      port: 8080
+      username: "admin"
+      password: "pass111"
+      path: /movies
+
+  series:
+    rss: https://ncore.pro/bookmarks/XXXNNNNNNXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    accept_all: true
+    qbittorrent:
+      host: qbittorrent
+      port: 8080
+      username: "admin"
+      password: "pass111"
+      path: /series/tv
+
+  anime:
+    rss: https://ncore.pro/bookmarks/XXXNNNNNNXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+    accept_all: true
+    qbittorrent:
+      host: qbittorrent
+      port: 8080
+      username: "admin"
+      password: "pass111"
+      path: /series/anime

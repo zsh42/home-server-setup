@@ -1,0 +1,12 @@
+{
+  "name": "home-server",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dc:up": "docker-compose -p \"home-server\" up --build -d"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
